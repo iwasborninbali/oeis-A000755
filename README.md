@@ -4,7 +4,7 @@
 **OEIS status** (lab registry, 28 Nov 2026):
 
 - [A000755](https://oeis.org/A000755), a(20) = 941580 from Flammenkamp's database, checked by orbit sums: **approved** (2026-08-23: approved). Certificate: complete.
-- [A000755](https://oeis.org/A000755), link to the repository (orbit-sum check of a(20)): **proposed** (2026-11-15: submitted: one %H line, the repository oeis-A000755 (link text = repository page title), between Guy and Riley). Certificate: complete.
+- [A000755](https://oeis.org/A000755), link to the repository (orbit-sum check of a(20)): **approved** (2026-11-28: approved: the live entry (revision #57 of 19 Nov 2026) has the link to the repository; no open draft (seen 29 Nov 2026 WITA)). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
