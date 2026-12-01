@@ -1,7 +1,7 @@
 # OEIS A000755: no-three-in-line configurations on a square grid
 
 <!-- oeis-status:begin -->
-**OEIS status** (lab registry, 30 Nov 2026):
+**OEIS status** (lab registry, 1 Dec 2026):
 
 - [A000755](https://oeis.org/A000755), a(20) = 941580 from Flammenkamp's database, checked by orbit sums: **approved** (2026-08-23: approved). Certificate: complete.
 - [A000755](https://oeis.org/A000755), link to the repository (orbit-sum check of a(20)): **approved** (2026-11-28: approved: the live entry (revision #57 of 19 Nov 2026) has the link to the repository; no open draft (seen 29 Nov 2026 WITA)). Certificate: complete.
